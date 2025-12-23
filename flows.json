@@ -1,0 +1,1272 @@
+[
+    {
+        "id": "f20cc66c387833a5",
+        "type": "tab",
+        "label": "Library Management",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "ui_tab_library",
+        "type": "ui_tab",
+        "name": "Library Management",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "46a5a4a9e09e33b7",
+        "type": "ui_tab",
+        "name": "Borrow & Return",
+        "icon": "swap_horiz",
+        "order": 2
+    },
+    {
+        "id": "af69a37f0bc8167b",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    },
+    {
+        "id": "ui_group_add",
+        "type": "ui_group",
+        "name": "Add Book",
+        "tab": "ui_tab_library",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "ui_group_search",
+        "type": "ui_group",
+        "name": "Search Books",
+        "tab": "ui_tab_library",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "ui_group_list",
+        "type": "ui_group",
+        "name": "Book List",
+        "tab": "ui_tab_library",
+        "order": 3,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "ui_group_remove",
+        "type": "ui_group",
+        "name": "Remove Book",
+        "tab": "ui_tab_library",
+        "order": 4,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "03071dd66c12dde7",
+        "type": "ui_group",
+        "name": "Borrow Book",
+        "tab": "46a5a4a9e09e33b7",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "d277d9ddfd805f41",
+        "type": "ui_group",
+        "name": "Return Book",
+        "tab": "46a5a4a9e09e33b7",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "b12394ae71de8128",
+        "type": "ui_group",
+        "name": "Borrow History",
+        "tab": "46a5a4a9e09e33b7",
+        "order": 3,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "99ac31eae7db3819",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "d395c656fcdb4999",
+        "type": "ui_form",
+        "z": "f20cc66c387833a5",
+        "name": "Add Book Form",
+        "label": "Add New Book",
+        "group": "ui_group_add",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "options": [
+            {
+                "label": "Title",
+                "value": "title",
+                "type": "text",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "Author",
+                "value": "author",
+                "type": "text",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "ISBN",
+                "value": "isbn",
+                "type": "text",
+                "required": false,
+                "rows": null
+            }
+        ],
+        "formValue": {
+            "title": "",
+            "author": "",
+            "isbn": ""
+        },
+        "payload": "",
+        "submit": "Add Book",
+        "cancel": "Clear",
+        "topic": "",
+        "topicType": "str",
+        "splitLayout": false,
+        "className": "",
+        "x": 120,
+        "y": 80,
+        "wires": [
+            [
+                "1aee32ad9b2aa9f3"
+            ]
+        ]
+    },
+    {
+        "id": "1aee32ad9b2aa9f3",
+        "type": "function",
+        "z": "f20cc66c387833a5",
+        "name": "Prepare Add Book",
+        "func": "msg.payload = JSON.stringify({\n    action: 'add',\n    data: msg.payload\n});\nreturn msg;",
+        "outputs": 1,
+        "x": 310,
+        "y": 80,
+        "wires": [
+            [
+                "417b6ed5186314f7"
+            ]
+        ]
+    },
+    {
+        "id": "417b6ed5186314f7",
+        "type": "exec",
+        "z": "f20cc66c387833a5",
+        "command": "python \"C:\\Users\\SK Ooi\\Local\\Learning\\USM\\Y3\\Semester 1\\CPT316\\Assignments\\Assignment 2\\library\\library-management-node-red\\python\\library_manager.py\"",
+        "addpay": "payload",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "Execute Add Book",
+        "x": 500,
+        "y": 80,
+        "wires": [
+            [
+                "54d1173be138b52c"
+            ],
+            [
+                "8b9a1bc60b53256c"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "54d1173be138b52c",
+        "type": "function",
+        "z": "f20cc66c387833a5",
+        "name": "Parse Add Response",
+        "func": "try {\n    const result = JSON.parse(msg.payload);\n    if (result.success) {\n        msg.payload = `✓ Book added: ${result.title} by ${result.author}`;\n        node.send([msg, null]);\n    } else {\n        msg.payload = `✗ Error: ${result.error}`;\n        node.send([null, msg]);\n    }\n} catch(e) {\n    msg.payload = `✗ Error: Failed to parse response`;\n    node.send([null, msg]);\n}\nreturn null;",
+        "outputs": 2,
+        "x": 690,
+        "y": 80,
+        "wires": [
+            [
+                "a52390a1a08cf90e",
+                "7b1a857a15a38c3b"
+            ],
+            [
+                "05ac6af2c1bf05f7"
+            ]
+        ]
+    },
+    {
+        "id": "a52390a1a08cf90e",
+        "type": "ui_toast",
+        "z": "f20cc66c387833a5",
+        "position": "top right",
+        "displayTime": "3",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "topic": "",
+        "name": "Success Notification",
+        "x": 920,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "05ac6af2c1bf05f7",
+        "type": "ui_toast",
+        "z": "f20cc66c387833a5",
+        "position": "top right",
+        "displayTime": "3",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "topic": "",
+        "name": "Error Notification",
+        "x": 920,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "5a4c3444feb23c8e",
+        "type": "ui_text_input",
+        "z": "f20cc66c387833a5",
+        "name": "Search Input",
+        "label": "Search by Title, Author, or ISBN",
+        "tooltip": "",
+        "group": "ui_group_search",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "mode": "text",
+        "delay": "300",
+        "topic": "",
+        "x": 120,
+        "y": 200,
+        "wires": [
+            [
+                "86b58b7a8e3b622e"
+            ]
+        ]
+    },
+    {
+        "id": "86b58b7a8e3b622e",
+        "type": "function",
+        "z": "f20cc66c387833a5",
+        "name": "Prepare Search",
+        "func": "msg.payload = JSON.stringify({\n    action: 'search',\n    data: { query: msg.payload }\n});\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 200,
+        "wires": [
+            [
+                "26e435d1b074499a"
+            ]
+        ]
+    },
+    {
+        "id": "26e435d1b074499a",
+        "type": "exec",
+        "z": "f20cc66c387833a5",
+        "command": "python \"C:\\Users\\SK Ooi\\Local\\Learning\\USM\\Y3\\Semester 1\\CPT316\\Assignments\\Assignment 2\\library\\library-management-node-red\\python\\library_manager.py\"",
+        "addpay": "payload",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "Execute Search",
+        "x": 490,
+        "y": 200,
+        "wires": [
+            [
+                "77e6654d5e2c8601"
+            ],
+            [
+                "8b9a1bc60b53256c"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "77e6654d5e2c8601",
+        "type": "function",
+        "z": "f20cc66c387833a5",
+        "name": "Parse Search Response",
+        "func": "try {\n    const result = JSON.parse(msg.payload);\n    if (result.success) {\n        msg.payload = result.books;\n    } else {\n        msg.payload = [];\n    }\n} catch(e) {\n    msg.payload = [];\n}\nreturn msg;",
+        "outputs": 1,
+        "x": 680,
+        "y": 200,
+        "wires": [
+            [
+                "c7b02081b3180ec5"
+            ]
+        ]
+    },
+    {
+        "id": "c7b02081b3180ec5",
+        "type": "function",
+        "z": "f20cc66c387833a5",
+        "name": "Format Search Results",
+        "func": "if (!msg.payload || msg.payload.length === 0) {\n    msg.payload = '<p style=\"text-align: center; padding: 20px; color: #666;\">No books found</p>';\n} else {\n    let html = '<div style=\"overflow-x: auto;\">';\n    html += '<table style=\"width:100%; border-collapse: collapse; margin-top: 10px;\">';\n    html += '<thead><tr style=\"background-color: #4CAF50; color: white;\">';\n    html += '<th style=\"padding: 10px; text-align: left; border: 1px solid #ddd;\">ID</th>';\n    html += '<th style=\"padding: 10px; text-align: left; border: 1px solid #ddd;\">Title</th>';\n    html += '<th style=\"padding: 10px; text-align: left; border: 1px solid #ddd;\">Author</th>';\n    html += '<th style=\"padding: 10px; text-align: left; border: 1px solid #ddd;\">ISBN</th>';\n    html += '<th style=\"padding: 10px; text-align: center; border: 1px solid #ddd;\">Status</th>';\n    html += '</tr></thead><tbody>';\n    \n    msg.payload.forEach((book, index) => {\n        const bgColor = index % 2 === 0 ? '#f9f9f9' : 'white';\n        const statusColor = book.available === 'yes' ? '#4CAF50' : '#f44336';\n        const statusText = book.available === 'yes' ? 'Available' : 'Borrowed';\n        html += `<tr style=\"background-color: ${bgColor};\">`;\n        html += `<td style=\"padding: 8px; border: 1px solid #ddd;\">${book.id}</td>`;\n        html += `<td style=\"padding: 8px; border: 1px solid #ddd; font-weight: bold;\">${book.title}</td>`;\n        html += `<td style=\"padding: 8px; border: 1px solid #ddd;\">${book.author}</td>`;\n        html += `<td style=\"padding: 8px; border: 1px solid #ddd;\">${book.isbn || 'N/A'}</td>`;\n        html += `<td style=\"padding: 8px; border: 1px solid #ddd; text-align: center; color: ${statusColor}; font-weight: bold;\">${statusText}</td>`;\n        html += '</tr>';\n    });\n    html += '</tbody></table></div>';\n    html += `<p style=\"text-align: center; margin-top: 10px; color: #666;\">Found: ${msg.payload.length} book(s)</p>`;\n    msg.payload = html;\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 880,
+        "y": 200,
+        "wires": [
+            [
+                "012e7488c005d769"
+            ]
+        ]
+    },
+    {
+        "id": "012e7488c005d769",
+        "type": "ui_template",
+        "z": "f20cc66c387833a5",
+        "group": "ui_group_search",
+        "name": "Search Results",
+        "order": 2,
+        "width": "6",
+        "height": "7",
+        "format": "<div ng-bind-html=\"msg.payload\"></div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "className": "",
+        "x": 1090,
+        "y": 200,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "015967e8e96bdaaf",
+        "type": "ui_button",
+        "z": "f20cc66c387833a5",
+        "name": "Refresh Book List",
+        "group": "ui_group_list",
+        "order": 1,
+        "width": "3",
+        "height": "1",
+        "passthru": false,
+        "label": "Refresh List",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "refresh",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "",
+        "x": 140,
+        "y": 320,
+        "wires": [
+            [
+                "6d8fa20da2e2e29f"
+            ]
+        ]
+    },
+    {
+        "id": "7b1a857a15a38c3b",
+        "type": "change",
+        "z": "f20cc66c387833a5",
+        "name": "Trigger Refresh Books",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 140,
+        "y": 360,
+        "wires": [
+            [
+                "6d8fa20da2e2e29f"
+            ]
+        ]
+    },
+    {
+        "id": "6d8fa20da2e2e29f",
+        "type": "function",
+        "z": "f20cc66c387833a5",
+        "name": "Prepare List",
+        "func": "msg.payload = JSON.stringify({\n    action: 'list',\n    data: {}\n});\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 340,
+        "y": 320,
+        "wires": [
+            [
+                "5c3bec560f0839f7"
+            ]
+        ]
+    },
+    {
+        "id": "5c3bec560f0839f7",
+        "type": "exec",
+        "z": "f20cc66c387833a5",
+        "command": "python \"C:\\Users\\SK Ooi\\Local\\Learning\\USM\\Y3\\Semester 1\\CPT316\\Assignments\\Assignment 2\\library\\library-management-node-red\\python\\library_manager.py\"",
+        "addpay": "payload",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "Execute List",
+        "x": 510,
+        "y": 320,
+        "wires": [
+            [
+                "8d7f2e2362c0a7fe"
+            ],
+            [
+                "8b9a1bc60b53256c"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "8d7f2e2362c0a7fe",
+        "type": "function",
+        "z": "f20cc66c387833a5",
+        "name": "Parse List Response",
+        "func": "try {\n    const result = JSON.parse(msg.payload);\n    if (result.success) {\n        msg.payload = result.books;\n    } else {\n        msg.payload = [];\n    }\n} catch(e) {\n    msg.payload = [];\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 680,
+        "y": 320,
+        "wires": [
+            [
+                "1f70b232196d41b1"
+            ]
+        ]
+    },
+    {
+        "id": "1f70b232196d41b1",
+        "type": "function",
+        "z": "f20cc66c387833a5",
+        "name": "Format List Results",
+        "func": "if (!msg.payload || msg.payload.length === 0) {\n    msg.payload = '<p style=\"text-align: center; padding: 20px; color: #666;\">No books in library. Add some books to get started!</p>';\n} else {\n    let html = '<div style=\"overflow-x: auto;\">';\n    html += '<table style=\"width:100%; border-collapse: collapse; margin-top: 10px;\">';\n    html += '<thead><tr style=\"background-color: #2196F3; color: white;\">';\n    html += '<th style=\"padding: 12px; text-align: left; border: 1px solid #ddd;\">ID</th>';\n    html += '<th style=\"padding: 12px; text-align: left; border: 1px solid #ddd;\">Title</th>';\n    html += '<th style=\"padding: 12px; text-align: left; border: 1px solid #ddd;\">Author</th>';\n    html += '<th style=\"padding: 12px; text-align: left; border: 1px solid #ddd;\">ISBN</th>';\n    html += '<th style=\"padding: 12px; text-align: center; border: 1px solid #ddd;\">Status</th>';\n    html += '<th style=\"padding: 12px; text-align: left; border: 1px solid #ddd;\">Borrowed By</th>';\n    html += '<th style=\"padding: 12px; text-align: left; border: 1px solid #ddd;\">Added Date</th>';\n    html += '</tr></thead><tbody>';\n    \n    msg.payload.forEach((book, index) => {\n        const bgColor = index % 2 === 0 ? '#f9f9f9' : 'white';\n        const statusColor = book.available === 'yes' ? '#4CAF50' : '#f44336';\n        const statusText = book.available === 'yes' ? 'Available' : 'Borrowed';\n        const borrowedBy = book.borrowed_by || '-';\n        html += `<tr style=\"background-color: ${bgColor};\">`;\n        html += `<td style=\"padding: 10px; border: 1px solid #ddd;\">${book.id}</td>`;\n        html += `<td style=\"padding: 10px; border: 1px solid #ddd; font-weight: bold;\">${book.title}</td>`;\n        html += `<td style=\"padding: 10px; border: 1px solid #ddd;\">${book.author}</td>`;\n        html += `<td style=\"padding: 10px; border: 1px solid #ddd;\">${book.isbn || 'N/A'}</td>`;\n        html += `<td style=\"padding: 10px; border: 1px solid #ddd; text-align: center; color: ${statusColor}; font-weight: bold;\">${statusText}</td>`;\n        html += `<td style=\"padding: 10px; border: 1px solid #ddd;\">${borrowedBy}</td>`;\n        html += `<td style=\"padding: 10px; border: 1px solid #ddd;\">${new Date(book.added_date).toLocaleDateString()}</td>`;\n        html += '</tr>';\n    });\n    html += '</tbody></table></div>';\n    html += `<p style=\"text-align: center; margin-top: 10px; color: #666; font-weight: bold;\">Total Books: ${msg.payload.length}</p>`;\n    msg.payload = html;\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 870,
+        "y": 320,
+        "wires": [
+            [
+                "f0398d87b3317efb"
+            ]
+        ]
+    },
+    {
+        "id": "f0398d87b3317efb",
+        "type": "ui_template",
+        "z": "f20cc66c387833a5",
+        "group": "ui_group_list",
+        "name": "Book List Display",
+        "order": 2,
+        "width": "12",
+        "height": "9",
+        "format": "<div ng-bind-html=\"msg.payload\"></div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1060,
+        "y": 320,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "1c1a0173d05d9f64",
+        "type": "ui_text_input",
+        "z": "f20cc66c387833a5",
+        "name": "Remove Book ID",
+        "label": "Enter Book ID to Remove",
+        "tooltip": "",
+        "group": "ui_group_remove",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "mode": "number",
+        "delay": "0",
+        "topic": "",
+        "sendOnBlur": true,
+        "className": "",
+        "topicType": "str",
+        "x": 130,
+        "y": 440,
+        "wires": [
+            [
+                "d8fb112ba8037856"
+            ]
+        ]
+    },
+    {
+        "id": "d8fb112ba8037856",
+        "type": "function",
+        "z": "f20cc66c387833a5",
+        "name": "Prepare Remove",
+        "func": "msg.payload = JSON.stringify({\n    action: 'remove',\n    data: { id: msg.payload }\n});\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 440,
+        "wires": [
+            [
+                "af6fe3ad69a44422"
+            ]
+        ]
+    },
+    {
+        "id": "af6fe3ad69a44422",
+        "type": "exec",
+        "z": "f20cc66c387833a5",
+        "command": "python \"C:\\Users\\SK Ooi\\Local\\Learning\\USM\\Y3\\Semester 1\\CPT316\\Assignments\\Assignment 2\\library\\library-management-node-red\\python\\library_manager.py\"",
+        "addpay": "payload",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "Execute Remove",
+        "x": 490,
+        "y": 440,
+        "wires": [
+            [
+                "13b00f5e988a362c"
+            ],
+            [
+                "8b9a1bc60b53256c"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "13b00f5e988a362c",
+        "type": "function",
+        "z": "f20cc66c387833a5",
+        "name": "Parse Remove Response",
+        "func": "try {\n    const result = JSON.parse(msg.payload);\n    if (result.success) {\n        msg.payload = `✓ ${result.message}`;\n        node.send([msg, null]);\n    } else {\n        msg.payload = `✗ Error: ${result.error}`;\n        node.send([null, msg]);\n    }\n} catch(e) {\n    msg.payload = `✗ Error: Failed to parse response`;\n    node.send([null, msg]);\n}\nreturn null;",
+        "outputs": 2,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 680,
+        "y": 440,
+        "wires": [
+            [
+                "21b48098d7ec1254",
+                "7b1a857a15a38c3b"
+            ],
+            [
+                "2ed2cafbd12627fa"
+            ]
+        ]
+    },
+    {
+        "id": "21b48098d7ec1254",
+        "type": "ui_toast",
+        "z": "f20cc66c387833a5",
+        "position": "top right",
+        "displayTime": "3",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "className": "",
+        "topic": "",
+        "name": "Remove Success",
+        "x": 910,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "2ed2cafbd12627fa",
+        "type": "ui_toast",
+        "z": "f20cc66c387833a5",
+        "position": "top right",
+        "displayTime": "3",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "topic": "",
+        "name": "Remove Error",
+        "x": 910,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "b5c1ff352ce16bdf",
+        "type": "ui_form",
+        "z": "f20cc66c387833a5",
+        "name": "Borrow Book Form",
+        "label": "Borrow a Book",
+        "group": "03071dd66c12dde7",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "options": [
+            {
+                "label": "Book ID",
+                "value": "book_id",
+                "type": "number",
+                "required": true
+            },
+            {
+                "label": "User ID",
+                "value": "user_id",
+                "type": "text",
+                "required": true
+            }
+        ],
+        "formValue": {
+            "book_id": "",
+            "user_id": ""
+        },
+        "payload": "",
+        "submit": "Borrow",
+        "cancel": "Clear",
+        "topic": "",
+        "x": 130,
+        "y": 560,
+        "wires": [
+            [
+                "aa34f76fdb9a5a56"
+            ]
+        ]
+    },
+    {
+        "id": "aa34f76fdb9a5a56",
+        "type": "function",
+        "z": "f20cc66c387833a5",
+        "name": "Prepare Borrow",
+        "func": "msg.payload = JSON.stringify({\n    action: 'borrow',\n    data: msg.payload\n});\nreturn msg;",
+        "outputs": 1,
+        "x": 310,
+        "y": 560,
+        "wires": [
+            [
+                "7f0b4c0718a44c90"
+            ]
+        ]
+    },
+    {
+        "id": "7f0b4c0718a44c90",
+        "type": "exec",
+        "z": "f20cc66c387833a5",
+        "command": "python \"C:\\Users\\SK Ooi\\Local\\Learning\\USM\\Y3\\Semester 1\\CPT316\\Assignments\\Assignment 2\\library\\library-management-node-red\\python\\library_manager.py\"",
+        "addpay": "payload",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "Execute Borrow",
+        "x": 490,
+        "y": 560,
+        "wires": [
+            [
+                "6b97b8f2d474c5c0"
+            ],
+            [
+                "8b9a1bc60b53256c"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "6b97b8f2d474c5c0",
+        "type": "function",
+        "z": "f20cc66c387833a5",
+        "name": "Parse Borrow Response",
+        "func": "try {\n    const result = JSON.parse(msg.payload);\n    if (result.success) {\n        msg.payload = `✓ ${result.message}`;\n        node.send([msg, null]);\n    } else {\n        msg.payload = `✗ Error: ${result.error}`;\n        node.send([null, msg]);\n    }\n} catch(e) {\n    msg.payload = `✗ Error: Failed to parse response`;\n    node.send([null, msg]);\n}\nreturn null;",
+        "outputs": 2,
+        "x": 680,
+        "y": 560,
+        "wires": [
+            [
+                "3c4d05a6c1b7fab2",
+                "458b864e014ef906",
+                "7b1a857a15a38c3b"
+            ],
+            [
+                "b3633581caabec09"
+            ]
+        ]
+    },
+    {
+        "id": "3c4d05a6c1b7fab2",
+        "type": "ui_toast",
+        "z": "f20cc66c387833a5",
+        "position": "top right",
+        "displayTime": "3",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "topic": "",
+        "name": "Borrow Success",
+        "x": 910,
+        "y": 540,
+        "wires": []
+    },
+    {
+        "id": "b3633581caabec09",
+        "type": "ui_toast",
+        "z": "f20cc66c387833a5",
+        "position": "top right",
+        "displayTime": "3",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "topic": "",
+        "name": "Borrow Error",
+        "x": 910,
+        "y": 580,
+        "wires": []
+    },
+    {
+        "id": "66c03afe38482544",
+        "type": "ui_form",
+        "z": "f20cc66c387833a5",
+        "name": "Return Book Form",
+        "label": "Return a Book",
+        "group": "d277d9ddfd805f41",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "options": [
+            {
+                "label": "Book ID",
+                "value": "book_id",
+                "type": "number",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "User ID (optional)",
+                "value": "user_id",
+                "type": "text",
+                "required": false,
+                "rows": null
+            }
+        ],
+        "formValue": {
+            "book_id": "",
+            "user_id": ""
+        },
+        "payload": "",
+        "submit": "Return",
+        "cancel": "Clear",
+        "topic": "",
+        "topicType": "str",
+        "splitLayout": false,
+        "className": "",
+        "x": 130,
+        "y": 680,
+        "wires": [
+            [
+                "c5b923269136eab1"
+            ]
+        ]
+    },
+    {
+        "id": "c5b923269136eab1",
+        "type": "function",
+        "z": "f20cc66c387833a5",
+        "name": "Prepare Return",
+        "func": "msg.payload = JSON.stringify({\n    action: 'return',\n    data: msg.payload\n});\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 680,
+        "wires": [
+            [
+                "278b0b5ca1538df0"
+            ]
+        ]
+    },
+    {
+        "id": "278b0b5ca1538df0",
+        "type": "exec",
+        "z": "f20cc66c387833a5",
+        "command": "python \"C:\\Users\\SK Ooi\\Local\\Learning\\USM\\Y3\\Semester 1\\CPT316\\Assignments\\Assignment 2\\library\\library-management-node-red\\python\\library_manager.py\"",
+        "addpay": "payload",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "Execute Return",
+        "x": 490,
+        "y": 680,
+        "wires": [
+            [
+                "d6c8a5839145ee7a"
+            ],
+            [
+                "8b9a1bc60b53256c"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "d6c8a5839145ee7a",
+        "type": "function",
+        "z": "f20cc66c387833a5",
+        "name": "Parse Return Response",
+        "func": "try {\n    const result = JSON.parse(msg.payload);\n    if (result.success) {\n        msg.payload = `✓ ${result.message}`;\n        node.send([msg, null]);\n    } else {\n        msg.payload = `✗ Error: ${result.error}`;\n        node.send([null, msg]);\n    }\n} catch(e) {\n    msg.payload = `✗ Error: Failed to parse response`;\n    node.send([null, msg]);\n}\nreturn null;",
+        "outputs": 2,
+        "x": 690,
+        "y": 680,
+        "wires": [
+            [
+                "0f27a0154f57de63",
+                "458b864e014ef906",
+                "7b1a857a15a38c3b"
+            ],
+            [
+                "de0a547dc20314b3"
+            ]
+        ]
+    },
+    {
+        "id": "0f27a0154f57de63",
+        "type": "ui_toast",
+        "z": "f20cc66c387833a5",
+        "position": "top right",
+        "displayTime": "3",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "topic": "",
+        "name": "Return Success",
+        "x": 910,
+        "y": 660,
+        "wires": []
+    },
+    {
+        "id": "de0a547dc20314b3",
+        "type": "ui_toast",
+        "z": "f20cc66c387833a5",
+        "position": "top right",
+        "displayTime": "3",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "topic": "",
+        "name": "Return Error",
+        "x": 910,
+        "y": 700,
+        "wires": []
+    },
+    {
+        "id": "410cf28a86615e91",
+        "type": "ui_button",
+        "z": "f20cc66c387833a5",
+        "name": "View History",
+        "group": "b12394ae71de8128",
+        "order": 1,
+        "width": "3",
+        "height": "1",
+        "passthru": false,
+        "label": "View All History",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "history",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "",
+        "x": 130,
+        "y": 800,
+        "wires": [
+            [
+                "fb1a1e8baa2df16f"
+            ]
+        ]
+    },
+    {
+        "id": "458b864e014ef906",
+        "type": "change",
+        "z": "f20cc66c387833a5",
+        "name": "Trigger Refresh Borrow",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 150,
+        "y": 840,
+        "wires": [
+            [
+                "fb1a1e8baa2df16f"
+            ]
+        ]
+    },
+    {
+        "id": "fb1a1e8baa2df16f",
+        "type": "function",
+        "z": "f20cc66c387833a5",
+        "name": "Prepare History",
+        "func": "msg.payload = JSON.stringify({\n    action: 'history',\n    data: {}\n});\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 350,
+        "y": 800,
+        "wires": [
+            [
+                "a7c375da69c352da"
+            ]
+        ]
+    },
+    {
+        "id": "a7c375da69c352da",
+        "type": "exec",
+        "z": "f20cc66c387833a5",
+        "command": "python \"C:\\Users\\SK Ooi\\Local\\Learning\\USM\\Y3\\Semester 1\\CPT316\\Assignments\\Assignment 2\\library\\library-management-node-red\\python\\library_manager.py\"",
+        "addpay": "payload",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "Execute History",
+        "x": 530,
+        "y": 800,
+        "wires": [
+            [
+                "8b442d9130f0fd7a"
+            ],
+            [
+                "8b9a1bc60b53256c"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "8b442d9130f0fd7a",
+        "type": "function",
+        "z": "f20cc66c387833a5",
+        "name": "Parse History Response",
+        "func": "try {\n    const result = JSON.parse(msg.payload);\n    if (result.success) {\n        msg.payload = result.records;\n    } else {\n        msg.payload = [];\n    }\n} catch(e) {\n    msg.payload = [];\n}\nreturn msg;",
+        "outputs": 1,
+        "x": 720,
+        "y": 800,
+        "wires": [
+            [
+                "c65fcb68ca168c3b"
+            ]
+        ]
+    },
+    {
+        "id": "c65fcb68ca168c3b",
+        "type": "function",
+        "z": "f20cc66c387833a5",
+        "name": "Format History Results",
+        "func": "if (!msg.payload || msg.payload.length === 0) {\n    msg.payload = '<p style=\"text-align: center; padding: 20px; color: #666;\">No borrow history found</p>';\n} else {\n    let html = '<div style=\"overflow-x: auto;\">';\n    html += '<table style=\"width:100%; border-collapse: collapse; margin-top: 10px;\">';\n    html += '<thead><tr style=\"background-color: #FF9800; color: white;\">';\n    html += '<th style=\"padding: 10px; text-align: left; border: 1px solid #ddd;\">Book ID</th>';\n    html += '<th style=\"padding: 10px; text-align: left; border: 1px solid #ddd;\">Book Title</th>';\n    html += '<th style=\"padding: 10px; text-align: left; border: 1px solid #ddd;\">User ID</th>';\n    html += '<th style=\"padding: 10px; text-align: left; border: 1px solid #ddd;\">Borrow Date</th>';\n    html += '<th style=\"padding: 10px; text-align: left; border: 1px solid #ddd;\">Return Date</th>';\n    html += '<th style=\"padding: 10px; text-align: center; border: 1px solid #ddd;\">Status</th>';\n    html += '</tr></thead><tbody>';\n    \n    msg.payload.forEach((record, index) => {\n        const bgColor = index % 2 === 0 ? '#f9f9f9' : 'white';\n        const statusColor = record.status === 'borrowed' ? '#f44336' : '#4CAF50';\n        html += `<tr style=\"background-color: ${bgColor};\">`;\n        html += `<td style=\"padding: 8px; border: 1px solid #ddd;\">${record.book_id}</td>`;\n        html += `<td style=\"padding: 8px; border: 1px solid #ddd; font-weight: bold;\">${record.book_title}</td>`;\n        html += `<td style=\"padding: 8px; border: 1px solid #ddd;\">${record.user_id}</td>`;\n        html += `<td style=\"padding: 8px; border: 1px solid #ddd;\">${new Date(record.borrow_date).toLocaleString()}</td>`;\n        html += `<td style=\"padding: 8px; border: 1px solid #ddd;\">${record.return_date !== 'Not returned' ? new Date(record.return_date).toLocaleString() : record.return_date}</td>`;\n        html += `<td style=\"padding: 8px; border: 1px solid #ddd; text-align: center; color: ${statusColor}; font-weight: bold;\">${record.status.toUpperCase()}</td>`;\n        html += '</tr>';\n    });\n    html += '</tbody></table></div>';\n    html += `<p style=\"text-align: center; margin-top: 10px; color: #666;\">Total Records: ${msg.payload.length}</p>`;\n    msg.payload = html;\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 920,
+        "y": 800,
+        "wires": [
+            [
+                "9b0cfe089d95040f"
+            ]
+        ]
+    },
+    {
+        "id": "9b0cfe089d95040f",
+        "type": "ui_template",
+        "z": "f20cc66c387833a5",
+        "group": "b12394ae71de8128",
+        "name": "History Display",
+        "order": 2,
+        "width": "12",
+        "height": "9",
+        "format": "<div ng-bind-html=\"msg.payload\"></div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "x": 1110,
+        "y": 800,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8b9a1bc60b53256c",
+        "type": "function",
+        "z": "f20cc66c387833a5",
+        "name": "Handle Error",
+        "func": "msg.payload = `✗ Python Error: ${msg.payload}`;\nreturn msg;",
+        "outputs": 1,
+        "x": 690,
+        "y": 940,
+        "wires": [
+            [
+                "0c59b7d2bf62e937"
+            ]
+        ]
+    },
+    {
+        "id": "0c59b7d2bf62e937",
+        "type": "ui_toast",
+        "z": "f20cc66c387833a5",
+        "position": "top right",
+        "displayTime": "3",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "className": "",
+        "topic": "",
+        "name": "Error Toast",
+        "x": 870,
+        "y": 940,
+        "wires": []
+    },
+    {
+        "id": "7fd15c6ed859dec4",
+        "type": "inject",
+        "z": "f20cc66c387833a5",
+        "name": "Load Books on Start",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 150,
+        "y": 1000,
+        "wires": [
+            [
+                "6d8fa20da2e2e29f"
+            ]
+        ]
+    },
+    {
+        "id": "8a5bf97a88118b98",
+        "type": "inject",
+        "z": "f20cc66c387833a5",
+        "name": "Load History on Start",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "1",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 160,
+        "y": 1040,
+        "wires": [
+            [
+                "fb1a1e8baa2df16f"
+            ]
+        ]
+    }
+]
